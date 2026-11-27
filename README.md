@@ -19,7 +19,7 @@
 
 #### Core & Frameworks
 - **Languages:** TypeScript, JavaScript (ES6+)
-- **Web & Meta-Frameworks:** React, Next.js, Angular, Gatsby
+- **Web & Meta-Frameworks:** React, Next.js, Angular, Gatsby, Astro
 - **Cross-Platform & Extensions:** React Native, Electron, WXT, Plasmo Framework
 
 #### UI, Styling & Design Systems
