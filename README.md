@@ -1,4 +1,4 @@
-# Hi, I'm Nikroks 👋
+# Hi, I'm Nikrokss 👋
 
 **Fullstack Developer** with **6+ years of commercial experience** building scalable web applications, cross-platform apps, browser extensions, and AI-powered products. Focused on end-to-end type safety, clean architecture, and high-performance user interfaces.
 
