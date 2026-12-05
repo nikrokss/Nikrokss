@@ -47,3 +47,9 @@
 - **Testing & Quality:** Vitest, Jest, Playwright
 - **Build & Monorepo:** Vite, Turbopack, NX, Turborepo, pnpm workspaces
 - **Infrastructure & CI/CD:** Docker, GitHub Actions, Vercel
+
+<br>
+
+## I've developed plugins for WebStorm:
+
+[![Get on JetBrains Marketplace](https://img.shields.io/jetbrains/plugin/v/36190-codex-commit-message?label=Codex%20Commit%20Message&logo=jetbrains)](https://plugins.jetbrains.com/plugin/36190-codex-commit-message)
